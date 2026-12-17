@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--HEAD-->
+<link rel="icon" type="image/png" href="/img/icon.png"><link rel="apple-touch-icon" href="/img/icon.png">
+<link rel="preload" href="/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="bow"></div>
+<div class="top0"><div class="w"><header><a class="logo" href="/de"><img id="logo" src="/img/logo.png" alt="OOTD Logo: Kleiderbügel in einem Regenbogenkreis" width="46" height="46">ootd</a>
+<nav id="nav" aria-label="Menu"><a href="/de/ki-stylist">KI-Stylist</a><a href="/de/packliste">Packliste</a><a href="/de/preise">Preise</a><a href="/de/magazin">Magazin</a><a href="/de/ueber-uns">Über uns</a></nav>
+<a class="btn" id="lang" href="<!--OTHER-->" lang="en" hreflang="en">English</a><a class="btn main" href="/de/ki-stylist">Outfit finden</a><button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menü</button></header></div></div>
+<main>
+
+<!-- ==================== START ==================== -->
+<div class="view" id="v-start">
+<div class="w"><div class="hero" id="start"><div>
+<h1>Was ziehe ich heute an?</h1>
+<p class="lead">OOTD plant dein Outfit aus Kleidern, die du schon hast. Passend zum Wetter und zu deinem Tag.</p>
+<div class="acts"><a class="btn main big" href="/de/ki-stylist">Outfit finden</a><a class="btn big" href="/de#so">So funktioniert es</a></div>
+<ul class="easy"><li>Kostenlos</li><li>Ohne Anmeldung</li><li>Direkt im Browser</li></ul></div>
+<div class="demo"><div id="sky"><div class="now"><div><div id="deg"></div><div id="cond"></div></div><svg id="wx" viewBox="0 0 92 72" aria-hidden="true"></svg></div><div class="look" id="look"></div></div>
+<div class="ctl"><p id="why" aria-live="polite"></p>
+<div><label for="temp">Wie warm ist es?</label><input id="temp" type="range" min="-5" max="32" step="1" value="10"></div>
+<div class="two"><div class="row" data-rain><button type="button" id="dry" data-r="0">Trocken</button><button type="button" id="wet" data-r="1">Regen</button></div>
+<div class="row" data-occ><button type="button" id="campus" data-o="campus">Campus</button><button type="button" id="work" data-o="work">Arbeit</button><button type="button" id="trip" data-o="trip">Reise</button></div></div></div></div>
+</div></div>
+
+<section class="steps" id="so"><div class="w"><h2>In drei Schritten zum Outfit</h2><ol>
+<li class="a"><div class="shot"><img src="/img/app-schrank.webp" alt="App-Entwurf: Kleider per Foto hinzufügen" width="460" height="939"></div><h3>Zeig uns deine Kleider</h3><p>Wenige Teile reichen für den Anfang. Du musst nichts Neues kaufen.</p></li>
+<li class="b"><div class="shot"><img src="/img/app-regen.webp" alt="App-Entwurf: Wetter in deiner Stadt" width="460" height="939"></div><h3>Wir prüfen das Wetter</h3><p>Temperatur und Regen in deiner Stadt, dazu deine Pläne für den Tag.</p></li>
+<li class="c"><div class="shot"><img src="/img/app-heute.webp" alt="App-Entwurf: Outfit für heute" width="460" height="939"></div><h3>Du ziehst dich an</h3><p>Ein passender Vorschlag mit Begründung. Was dir nicht gefällt, tauschst du.</p></li></ol></div></section>
+
+<section class="askband" id="frag-ootd"><div class="w ask"><div><h2>Frag deinen Kleiderschrank</h2><p>Sag dem KI-Stylisten, was heute ansteht. Er kombiniert nur Kleider, die du ihm zeigst.</p></div>
+<div class="panel"><form id="f1" class="askrow"><input id="q1" type="text" aria-label="Frage" placeholder="Was steht heute an?" maxlength="300" autocomplete="off"><button type="submit" class="main">Fragen</button></form><div class="chips" data-chips></div></div></div></section>
+
+<section class="who" id="kunden"><div class="w"><h2>Für Morgen ohne Stress</h2><div class="g">
+<div><img src="/img/amina.jpg" alt="Amina, Beispielkundin" width="602" height="376"><div><h3>Amina, 21, studiert in Hof</h3><p>Die Vorlesung beginnt um 8, und draußen regnet es. OOTD zeigt ihr ein fertiges Outfit aus ihrem Schrank, damit sie den Bus schafft.</p><a class="go" href="/de/ki-stylist" data-set="8,1,campus">Aminas Outfit ansehen</a></div></div>
+<div><img src="/img/siraj.jpg" alt="Siraj, Beispielkunde" width="602" height="376"><div><h3>Siraj, 30, Berater in München</h3><p>Zwei Termine, ein Abendessen und nur Handgepäck. OOTD schreibt ihm eine kurze Packliste für das Wetter am Reiseziel.</p><a class="go" href="/de/packliste">Sirajs Packliste ansehen</a></div></div></div>
+<p class="small">Amina und Siraj sind erfundene Beispielkunden. Die Bilder wurden mit KI erstellt.</p></div></section>
+
+<section class="app" id="app"><div class="w"><div class="hd"><div><h2>Mehr in der App</h2><p class="i">Die App ist in Planung. So soll sie aussehen.</p></div><div class="row"><button type="button" id="gp" aria-label="Zurück">←</button><button type="button" id="gn" aria-label="Weiter">→</button></div></div>
+<div id="gal" tabindex="0" role="group" aria-label="App"><figure><img src="/img/app-stil.webp" alt="App-Entwurf: Stilprofil" width="460" height="939"><figcaption><h3>Stilprofil</h3><p>Kurz sagen, was dir gefällt und ob dir schnell kalt ist</p></figcaption></figure><figure><img src="/img/app-warum.webp" alt="App-Entwurf: Warum dieser Look?" width="460" height="939"><figcaption><h3>Warum dieser Look?</h3><p>Eine klare Begründung, und jedes Teil lässt sich tauschen</p></figcaption></figure><figure><img src="/img/app-woche.webp" alt="App-Entwurf: Wochenplan" width="460" height="939"><figcaption><h3>Wochenplan</h3><p>Outfits für Vorlesung, Termin und Abendessen</p></figcaption></figure><figure><img src="/img/app-reise.webp" alt="App-Entwurf: Packliste" width="460" height="939"><figcaption><h3>Packliste</h3><p>Ein kleiner Koffer für das Wetter am Reiseziel</p></figcaption></figure><figure><img src="/img/app-zahlen.webp" alt="App-Entwurf: Stil-Statistik" width="460" height="939"><figcaption><h3>Stil-Statistik</h3><p>Sieh, welche Teile du trägst und welche warten</p></figcaption></figure></div></div></section>
+
+<section id="funktionen"><div class="w feat"><div><h2>Was OOTD für dich tut</h2><p>Fünf Dinge kannst du schon heute ausprobieren. Vier kommen mit der App.</p><a class="btn main" href="/de/preise">Preise ansehen</a></div>
+<ul><li><b>Digitaler Kleiderschrank</b><span class="s on">Jetzt testen</span><p>Teile auswählen oder eigene per Name oder Foto hinzufügen</p></li>
+<li><b>Stilprofil</b><span class="s on">Jetzt testen</span><p>Dein Stil, und ob dir schnell kalt oder warm ist</p></li>
+<li><b>KI-Stylist</b><span class="s on">Jetzt testen</span><p>Ein Outfit für Wetter, Anlass und deinen Wunsch</p></li>
+<li><b>Teile tauschen</b><span class="s on">Jetzt testen</span><p>„Nicht mein Stil“ antippen, und OOTD sucht etwas anderes</p></li>
+<li><b>Packliste</b><span class="s on">Jetzt testen</span><p>Das Richtige einpacken, ohne zu viel mitzunehmen</p></li>
+<li><b>Wochenplan</b><span class="s off">Mit der App</span><p>Am Sonntag die Outfits für die ganze Woche</p></li>
+<li><b>Regenwarnung</b><span class="s off">Mit der App</span><p>Eine Nachricht, wenn sich das Wetter dreht, nur wenn du sie willst</p></li>
+<li><b>Stil-Statistik</b><span class="s off">Mit der App</span><p>Welche Teile du oft trägst und welche vergessen sind</p></li>
+<li><b>Teilen</b><span class="s off">Mit der App</span><p>Deinen Look auf Instagram, TikTok oder Pinterest zeigen</p></li></ul></div></section>
+
+<section class="know"><div class="w"><h2>Gut zu wissen</h2><div><details><summary>Was kostet OOTD?</summary><p>Geplant sind eine kostenlose Version und Premium. Der Testpreis für Premium ist 3,99 € im Monat oder 29,99 € im Jahr, nach 7 Tagen kostenloser Probe. Er ist noch nicht endgültig.</p></details><details><summary>Was passiert mit meinen Fotos und meinen Angaben?</summary><p>Dein Kleiderschrank und deine Fotos bleiben in deinem Browser. Nur wenn du die KI fragst, gehen deine Frage, dein Stil und die Namen deiner Kleider an die KI. Fotos werden nicht gesendet.</p></details><details><summary>Kann ich die OOTD-App schon herunterladen?</summary><p>Noch nicht. Auf dieser Website kannst du die wichtigsten Funktionen aber schon im Browser ausprobieren.</p></details></div><a class="go" href="/de/fragen">Alle Fragen und Antworten</a></div></section>
+
+<section class="last"><div class="w"><h2>Probier es mit deinen eigenen Kleidern</h2><a class="btn big" href="/de/ki-stylist">Outfit finden</a></div></section>
+</div>
+
+<!-- ==================== STYLIST ==================== -->
+<div class="view" id="v-stylist" hidden>
+<div class="w"><div class="top" id="stylist"><h1>Dein KI-Stylist</h1><p>Wähle das Wetter, deinen Stil und deine Kleider. Dann frag, was du anziehen sollst.</p></div>
+<div class="st"><div class="panel">
+<div><div class="wx2"><h2>Dein Tag</h2><output id="deg2"></output></div>
+<form id="fc" class="askrow" style="margin-top:14px"><input type="text" id="city" aria-label="Stadt" placeholder="Stadt, z. B. Hof" maxlength="60" autocomplete="off"><button type="submit" id="cityb">Wetter suchen</button></form><p class="msg" id="citym" role="status" style="margin-top:8px"></p>
+<label for="temp2" style="margin-top:12px">Temperatur</label><input id="temp2" type="range" min="-5" max="32" step="1" value="10">
+<div class="row" data-rain><button type="button" data-r="0">Trocken</button><button type="button" data-r="1">Regen</button></div>
+<div class="row" data-occ style="margin-top:10px"><button type="button" data-o="campus">Campus</button><button type="button" data-o="work">Arbeit</button><button type="button" data-o="trip">Reise</button></div></div></div>
+<div class="panel" id="chat"><h2>Was ziehst du an?</h2>
+<div id="log" aria-live="polite"></div>
+<div><form id="f2" class="askrow"><input type="text" id="q2" aria-label="Frage" placeholder="Schreib deinen Wunsch" maxlength="300" autocomplete="off"><button type="submit" class="main" id="go">Fragen</button></form><div class="chips" data-chips></div></div>
+<p class="small" id="aim"></p></div>
+<div class="panel"><div><h2>Dein Stil</h2><div class="row" id="vibe" style="margin-top:12px"></div><p class="lab" style="margin:16px 0 8px">Wie geht es dir bei Kälte?</p><div class="row" id="cold"><button type="button" data-c="-1">Mir ist schnell warm</button><button type="button" data-c="0">Normal</button><button type="button" data-c="1">Mir ist schnell kalt</button></div></div>
+<div><h2>Dein Kleiderschrank</h2><p class="small" style="margin-top:6px">Beispielteile zum Start. Tippe an, was du nicht hast.</p><div id="clos"></div></div>
+<form class="add" id="fa"><h3 style="margin-bottom:12px">Eigenes Teil hinzufügen</h3>
+<div id="phw" style="margin-bottom:14px"><span class="btn" id="phl"><span id="pht">Foto wählen</span><input id="ph" type="file" accept="image/*" aria-label="Foto"></span></div>
+<label for="an">Name</label><input type="text" id="an" maxlength="40" autocomplete="off" placeholder="z. B. Roter Wollschal" style="margin-bottom:10px">
+<div class="r"><div><label for="ak">Art</label><select id="ak"></select></div><div><label for="ac">Farbe</label><input id="ac" type="color" value="#c4532f"></div></div>
+<div class="acts"><button type="submit" class="main">Hinzufügen</button><button type="button" id="reset">Schrank zurücksetzen</button></div><p class="msg" id="am" role="status" style="margin-top:10px"></p></form>
+</div>
+</div></div>
+</div>
+
+<!-- ==================== REISE ==================== -->
+<div class="view" id="v-reise" hidden>
+<div class="w"><div class="top" id="reise"><h1>Weniger packen, alles dabei</h1><p>Sag uns Dauer, Wetter und Termine. Du bekommst eine kurze Liste zum Abhaken. In der App ist das für Premium geplant.</p></div>
+<div class="pk"><div class="panel" id="fp"><div><output id="pdo"></output><label for="pd">Wie viele Tage?</label><input id="pd" type="range" min="1" max="10" value="3"></div>
+<div><output id="pto"></output><label for="pt">Temperatur am Ziel</label><input id="pt" type="range" min="-5" max="32" value="12"></div>
+<div><output id="pmo"></output><label for="pm">Tage mit Terminen</label><input id="pm" type="range" min="0" max="10" value="2"></div>
+<div class="row"><button type="button" id="pr0">Trocken</button><button type="button" id="pr1">Regen</button></div></div>
+<div class="panel"><div class="pkh"><h2 id="pkt">Deine Liste</h2><output id="pkc"></output></div><ul id="pl"></ul></div></div></div>
+</div>
+
+<!-- ==================== PREISE ==================== -->
+<div class="view" id="v-preise" hidden>
+<div class="w"><div class="top" id="preise" style="padding-bottom:20px"><h1>Starte kostenlos</h1><p>Dein tägliches Outfit kostet nichts. Premium kannst du 7 Tage kostenlos testen.</p></div>
+<div class="row"><button type="button" id="pmon">Monatlich</button><button type="button" id="pyear">Jährlich</button></div>
+<div class="pr"><div><h2>Basis</h2><p class="p">0 €</p><p>Für jeden Tag</p><ul><li>Ein Outfit für jeden Tag</li><li>Bis zu 30 Teile im Kleiderschrank</li><li>Einfache Wetterhinweise</li></ul><a class="btn main" href="/de/ki-stylist">Jetzt ausprobieren</a></div>
+<div><h2>Premium</h2><p class="p" id="pp"></p><p id="pn"></p><ul><li>Alles aus Basis, ohne Werbung</li><li>Unbegrenzt viele Teile im Kleiderschrank</li><li>Packlisten und Outfits für die ganze Woche</li><li>Stil-Statistik</li></ul><a class="btn" href="/de/packliste">Packliste testen</a></div></div>
+<p class="after">In der kostenlosen Version kann es Empfehlungen von Partnern geben. Sie sind immer klar markiert. Alle Preise sind Testpreise aus unserem Konzept, und du kannst hier nichts kaufen.</p></div></div>
+
+<!-- ==================== MAGAZIN ==================== -->
+<div class="view" id="v-magazin" hidden>
+<div class="w"><div class="top" id="magazin"><h1>Magazin: gut angezogen bei jedem Wetter</h1><p>Kurze Antworten auf Fragen, die sich jeden Morgen stellen. Aus normalen Kleidern, ohne Einkaufsliste.</p></div>
+<article><div><h2><a href="/de/magazin/outfit-bei-10-grad">Outfit bei 10 Grad: so frierst und schwitzt du nicht</a></h2></div><div class="t"><p>Das beste Outfit bei 10 Grad besteht aus drei Schichten: ein dünnes Oberteil, ein warmer Pullover und eine Jacke, die du leicht ausziehen kannst.</p><div class="look" data-look="jack,jump,jeans,snea"></div><a class="btn" href="/de/magazin/outfit-bei-10-grad">Artikel lesen</a></div></article>
+<article><div><h2><a href="/de/magazin/outfit-bei-regen">Outfit bei Regen: auf Jacke und Schuhe kommt es an</a></h2></div><div class="t"><p>Bei Regen brauchst du nur zwei besondere Teile: eine Jacke, die Wasser abhält, und Schuhe, die innen trocken bleiben.</p><div class="look" data-look="rain,jump,jeans,boots"></div><a class="btn" href="/de/magazin/outfit-bei-regen">Artikel lesen</a></div></article>
+<article><div><h2><a href="/de/magazin/leicht-packen">Drei Tage, ein Rucksack: so packst du leicht</a></h2></div><div class="t"><p>Für drei Tage reichen fünf große Teile: ein Blazer, zwei Oberteile, eine Hose und ein Pullover, dazu Wäsche und die Schuhe an deinen Füßen.</p><div class="look" data-look="blaz,shirt,chino,bag"></div><a class="btn" href="/de/magazin/leicht-packen">Artikel lesen</a></div></article>
+</div></div>
+
+<div class="view" id="v-artikel" hidden><div class="w"><p class="back" id="artikel"><a href="/de/magazin">Zurück zum Magazin</a></p><article class="one"><div><h1>Outfit bei 10 Grad: so frierst und schwitzt du nicht</h1><div class="look" data-look="jack,jump,jeans,snea"></div></div><div class="t">
+<p>Das beste Outfit bei 10 Grad besteht aus drei Schichten: ein dünnes Oberteil, ein warmer Pullover und eine Jacke, die du leicht ausziehen kannst. Am Morgen ist es oft kühl, am Mittag wärmer. Mit Schichten passt du dich schnell an.</p>
+<h2 class="s">Drei Looks aus normalen Kleidern</h2>
+<ul class="fits"><li><b>Campus</b>T-Shirt, Pullover, Jeans und Sneaker, dazu eine leichte Jacke</li><li><b>Arbeit</b>Hemd, feiner Strickpullover, Stoffhose und geschlossene Schuhe</li><li><b>Städtereise</b>Langarmshirt, Pullover, bequeme Hose und eine Regenjacke</li></ul></div></article><div class="more"><h2>Mehr aus dem Magazin</h2><div class="acts"><a class="btn" href="/de/magazin/outfit-bei-regen">Outfit bei Regen</a><a class="btn" href="/de/magazin/leicht-packen">Leicht packen</a><a class="btn main" href="/de/ki-stylist">Outfit für heute finden</a></div></div></div></div>
+
+<div class="view" id="v-regen" hidden><div class="w"><p class="back" id="regen"><a href="/de/magazin">Zurück zum Magazin</a></p><article class="one"><div><h1>Outfit bei Regen: auf Jacke und Schuhe kommt es an</h1><div class="look" data-look="rain,jump,jeans,boots"></div></div><div class="t"><p>Bei Regen brauchst du nur zwei besondere Teile: eine Jacke, die Wasser abhält, und Schuhe, die innen trocken bleiben. Der Rest deines Outfits kann gleich bleiben.</p><h2 class="s">Was du besser zu Hause lässt</h2><p>Wildleder und helle Stoffschuhe werden schnell fleckig. Lange, weite Hosen saugen Wasser vom Boden auf. Eine Hose, die über dem Schuh endet, bleibt länger trocken.</p></div></article><div class="more"><h2>Mehr aus dem Magazin</h2><div class="acts"><a class="btn" href="/de/magazin/outfit-bei-10-grad">Outfit bei 10 Grad</a><a class="btn" href="/de/magazin/leicht-packen">Leicht packen</a><a class="btn main" href="/de/ki-stylist">Outfit für heute finden</a></div></div></div></div>
+
+<div class="view" id="v-drei-tage" hidden><div class="w"><p class="back" id="drei-tage"><a href="/de/magazin">Zurück zum Magazin</a></p><article class="one"><div><h1>Drei Tage, ein Rucksack: so packst du leicht</h1><div class="look" data-look="blaz,shirt,chino,bag"></div></div><div class="t"><p>Für drei Tage reichen fünf große Teile: ein Blazer, zwei Oberteile, eine Hose und ein Pullover, dazu Wäsche und die Schuhe an deinen Füßen. Wähle Farben, die alle zueinander passen. Dann wird aus jedem Oberteil ein neues Outfit.</p><h2 class="s">Der einfachste Trick</h2><p>Trage die schwersten Sachen auf der Fahrt: Jacke, Pullover und die festen Schuhe. So bleibt die Tasche klein.</p><a class="btn" href="/de/packliste">Eigene Packliste machen</a></div></article><div class="more"><h2>Mehr aus dem Magazin</h2><div class="acts"><a class="btn" href="/de/magazin/outfit-bei-10-grad">Outfit bei 10 Grad</a><a class="btn" href="/de/magazin/outfit-bei-regen">Outfit bei Regen</a><a class="btn main" href="/de/ki-stylist">Outfit für heute finden</a></div></div></div></div>
+
+
+<!-- ==================== PARTNER ==================== -->
+<div class="view" id="v-partner" hidden>
+<div class="w"><div class="top" id="partner"><h1>Sei da, wenn jemand entscheidet, was er anzieht</h1><p>OOTD kennt den Anlass, das Wetter und den Kleiderschrank. Wenn wirklich etwas fehlt, kann ein passendes Angebot helfen.</p></div></div>
+<div class="pa"><div><h2>Modemarken</h2><p>Zeigt passende Teile, wenn im Schrank eine Lücke ist.</p><ul><li>Empfehlung nach Wetter und Anlass</li><li>Klar als Anzeige markiert</li><li>Provision nur bei einem Kauf</li></ul></div>
+<div><h2>Secondhand-Plattformen</h2><p>Viele Teile hängen ungetragen im Schrank. Bei euch finden sie jemanden, der sie trägt.</p><ul><li>Hinweis auf lange nicht getragene Teile</li><li>Direkter Weg zum Verkauf</li><li>Passend zur Idee: erst nutzen, dann kaufen</li></ul></div>
+<div><h2>Hochschulen und Events</h2><p>Wir zeigen OOTD dort, wo der Morgen früh beginnt.</p><ul><li>Stand auf dem Campus mit Live-Demo</li><li>Workshop: ein Teil, drei Outfits</li><li>Flyer mit QR-Code</li></ul></div></div>
+<section><div class="w rule"><h2>Unsere Regeln für Werbung</h2><ol><li><b>Eigene Kleider kommen zuerst</b>Ein Angebot erscheint nur, wenn im Schrank nichts passt.</li><li><b>Werbung ist immer erkennbar</b>Jede bezahlte Empfehlung trägt das Wort „Anzeige“.</li><li><b>Keine persönlichen Daten für Partner</b>Partner sehen Zahlen, aber nie den Kleiderschrank einer Person.</li></ol></div></section>
+<section class="light"><div class="w"><h2>Stand heute</h2><p style="max-width:42em;margin:14px 0 22px">Die Partnerschaften sind Teil unseres Geschäftsmodells und noch nicht gestartet. Am besten verstehst du die Idee, wenn du den Stylisten selbst ausprobierst.</p><a class="btn main" href="/de/ki-stylist">KI-Stylist ausprobieren</a></div></section></div>
+
+<!-- ==================== UEBER UNS ==================== -->
+<div class="view" id="v-ueber-uns" hidden>
+<div class="w"><div class="top" id="ueber-uns"><h1>Der Schrank ist voll, und trotzdem fehlt das Outfit</h1></div><div class="ab"><div class="t"><p>Diesen Moment kennen viele: Draußen regnet es, der Bus kommt gleich, und nichts scheint zu passen. Die Wetter-App sagt, wie kalt es ist. Aber sie kennt deinen Schrank nicht.</p><p>OOTD verbindet beides. Der Name kommt vom Hashtag „Outfit of the Day“. Unsere Idee: Die App schlägt zuerst Kleider vor, die du schon hast, und nicht neue aus einem Shop.</p><p>Wir sind Gruppe J im Modul AI-driven Marketing an der Hochschule Hof. Wir entwickeln OOTD als Studienprojekt im Wintersemester 2026/27. Der Pilot startet in Deutschland, unser Ziel ist ganz Europa.</p></div><img id="logo3" src="/img/logo.png" alt="OOTD Logo"></div></div>
+<section class="val"><div class="w g"><div><h2>Deine Kleider zuerst</h2><p>Wir schlagen vor, was im Schrank hängt. Werbung wäre immer klar markiert.</p></div><div><h2>Du entscheidest</h2><p>OOTD macht Vorschläge, keine Regeln. Jedes Teil lässt sich tauschen.</p></div><div><h2>Ehrlich mit KI</h2><p>Wir zeigen, wann eine Antwort von der KI kommt. Die KI kann Fehler machen.</p></div></div></section></div>
+
+<!-- ==================== FRAGEN ==================== -->
+<div class="view" id="v-fragen" hidden>
+<div class="w"><div class="top" id="fragen"><h1>Fragen und kurze Antworten</h1></div></div>
+<section class="light qa"><div class="w g"><div><h2>Nutzt OOTD wirklich meine eigenen Kleider?</h2><p>Ja. Du zeigst OOTD deine Kleider, und OOTD kombiniert sie zu Outfits. Im KI-Stylisten auf dieser Seite kannst du das schon testen.</p></div>
+<div><h2>Kennt OOTD das Wetter in meiner Stadt?</h2><p>Ja. Du gibst im KI-Stylisten deine Stadt ein, und OOTD holt die Vorhersage für heute. Du kannst das Wetter auch selbst einstellen.</p></div>
+<div><h2>Was kostet OOTD?</h2><p>Geplant sind eine kostenlose Version und Premium. Der Testpreis für Premium ist 3,99 € im Monat oder 29,99 € im Jahr, nach 7 Tagen kostenloser Probe. Er ist noch nicht endgültig.</p></div>
+<div><h2>Was passiert mit meinen Fotos und meinen Angaben?</h2><p>Dein Kleiderschrank und deine Fotos bleiben in deinem Browser. Nur wenn du die KI fragst, gehen deine Frage, dein Stil und die Namen deiner Kleider an die KI. Fotos werden nicht gesendet.</p></div>
+<div><h2>Was ist anders als bei einer Wetter-App?</h2><p>Eine Wetter-App zeigt dir 10 Grad und Regen. OOTD sagt dir, was du aus deinem Schrank dazu anziehen kannst.</p></div>
+<div><h2>Hilft OOTD beim Packen für eine Reise?</h2><p>Ja. Du gibst Dauer, Wetter und Termine ein und bekommst eine kurze Packliste zum Abhaken. In der App ist das für Premium geplant.</p></div>
+<div><h2>Ist die KI auf dieser Seite echt?</h2><p>Ja, der KI-Stylist nutzt ein Sprachmodell. Wenn es nicht verfügbar ist, antwortet OOTD mit einfachen Regeln. Unter jeder Antwort steht, woher sie kommt.</p></div>
+<div><h2>Kann ich die OOTD-App schon herunterladen?</h2><p>Noch nicht. Auf dieser Website kannst du die wichtigsten Funktionen aber schon im Browser ausprobieren.</p></div></div></section></div>
+
+<!-- ==================== RECHTLICHES ==================== -->
+<div class="view" id="v-datenschutz" hidden>
+<div class="w"><div class="top" id="datenschutz"><h1>Datenschutz und Impressum</h1><p>Das Wichtigste: Wir speichern nichts von dem, was du hier eingibst.</p></div><div class="law">
+<h2>Dein Kleiderschrank</h2><p>Dein Stilprofil, deine Teile und kleine Vorschaubilder deiner Fotos bleiben in deinem Browser auf diesem Gerät. Mit „Schrank zurücksetzen“ löschst du sie.</p>
+<h2>Der KI-Stylist</h2><p>Wenn du eine Frage stellst, gehen dein Text, das Wetter, dein Stilprofil und die Namen deiner Teile über unseren Server an ein Sprachmodell beim Dienst Groq in den USA. Wir speichern die Fragen nicht. Schreib bitte keine persönlichen Daten in das Feld.</p>
+<h2>Deine Fotos</h2><p>Fotos deiner Kleider werden nur in deinem Browser verkleinert und gespeichert. Sie werden nicht gesendet.</p>
+<h2>Wetter</h2><p>Wenn du eine Stadt suchst, fragt unser Server die Vorhersage beim Dienst Open-Meteo ab. Dorthin geht nur der Name der Stadt. Deinen Standort fragen wir nicht ab. Wetterdaten: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
+<h2>Hosting und Cookies</h2><p>Die Seite läuft auf Servern eines Hosting-Anbieters. Er verarbeitet technische Daten wie deine IP-Adresse, damit die Seite geladen werden kann. Wir setzen keine Cookies und nutzen keine Statistik-Werkzeuge. Schriften und Bilder kommen von unserem eigenen Server.</p>
+<h2>Impressum</h2><p>OOTD ist ein Studienprojekt der Gruppe J im Modul AI-driven Marketing, Wintersemester 2026/27, Hochschule Hof. Die App ist in Planung, und auf dieser Seite wird nichts verkauft. Text, Code und Personenbilder wurden mit Hilfe von KI erstellt.</p></div></div></div>
+</main>
+<div class="bow"></div>
+<footer><div class="w"><div><a class="logo" href="/de"><img id="logo2" src="/img/logo.png" alt="" width="52" height="52">ootd</a><p>Style meets the forecast. Ein Studienprojekt der Hochschule Hof. Die App ist in Planung.</p></div>
+<div class="c"><b>Ausprobieren</b><a href="/de/ki-stylist">KI-Stylist</a><a href="/de/packliste">Packliste</a><a href="/de/preise">Preise</a></div>
+<div class="c"><b>Magazin</b><a href="/de/magazin/outfit-bei-10-grad">Outfit bei 10 Grad</a><a href="/de/magazin/outfit-bei-regen">Outfit bei Regen</a><a href="/de/magazin/leicht-packen">Leicht packen</a></div>
+<div class="c"><b>OOTD</b><a href="/de/ueber-uns">Über uns</a><a href="/de/partner">Für Partner</a><a href="/de/fragen">Fragen</a><a href="/de/datenschutz">Datenschutz und Impressum</a></div></div></footer>
+<script src="/routes.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

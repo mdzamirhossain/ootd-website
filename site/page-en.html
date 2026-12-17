@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--HEAD-->
+<link rel="icon" type="image/png" href="/img/icon.png"><link rel="apple-touch-icon" href="/img/icon.png">
+<link rel="preload" href="/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="bow"></div>
+<div class="top0"><div class="w"><header><a class="logo" href="/"><img id="logo" src="/img/logo.png" alt="OOTD logo: a hanger in a rainbow circle" width="46" height="46">ootd</a>
+<nav id="nav" aria-label="Menu"><a href="/ai-stylist">AI stylist</a><a href="/packing-list">Packing list</a><a href="/prices">Prices</a><a href="/magazine">Magazine</a><a href="/about-us">About us</a></nav>
+<a class="btn" id="lang" href="<!--OTHER-->" lang="de" hreflang="de">Deutsch</a><a class="btn main" href="/ai-stylist">Find my outfit</a><button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button></header></div></div>
+<main>
+
+<!-- ==================== START ==================== -->
+<div class="view" id="v-start">
+<div class="w"><div class="hero" id="start"><div>
+<h1>What should I wear today?</h1>
+<p class="lead">OOTD plans your outfit from clothes you already own. It fits the weather and your day.</p>
+<div class="acts"><a class="btn main big" href="/ai-stylist">Find my outfit</a><a class="btn big" href="/#so">How it works</a></div>
+<ul class="easy"><li>Free</li><li>No sign-up</li><li>In your browser</li></ul></div>
+<div class="demo"><div id="sky"><div class="now"><div><div id="deg"></div><div id="cond"></div></div><svg id="wx" viewBox="0 0 92 72" aria-hidden="true"></svg></div><div class="look" id="look"></div></div>
+<div class="ctl"><p id="why" aria-live="polite"></p>
+<div><label for="temp">How warm is it?</label><input id="temp" type="range" min="-5" max="32" step="1" value="10"></div>
+<div class="two"><div class="row" data-rain><button type="button" id="dry" data-r="0">Dry</button><button type="button" id="wet" data-r="1">Rain</button></div>
+<div class="row" data-occ><button type="button" id="campus" data-o="campus">Campus</button><button type="button" id="work" data-o="work">Work</button><button type="button" id="trip" data-o="trip">Travel</button></div></div></div></div>
+</div></div>
+
+<section class="steps" id="so"><div class="w"><h2>Your outfit in three steps</h2><ol>
+<li class="a"><div class="shot"><img src="/img/app-schrank.webp" alt="App design: add clothes by photo" width="460" height="939"></div><h3>Show us your clothes</h3><p>A few pieces are enough to start. You do not need to buy anything new.</p></li>
+<li class="b"><div class="shot"><img src="/img/app-regen.webp" alt="App design: the weather in your city" width="460" height="939"></div><h3>We check the weather</h3><p>Temperature and rain in your city, together with your plans for the day.</p></li>
+<li class="c"><div class="shot"><img src="/img/app-heute.webp" alt="App design: today’s outfit" width="460" height="939"></div><h3>You get dressed</h3><p>One fitting suggestion with a reason. You swap what you do not like.</p></li></ol></div></section>
+
+<section class="askband" id="frag-ootd"><div class="w ask"><div><h2>Ask your wardrobe</h2><p>Tell the AI stylist about your day. It only combines clothes that you show it.</p></div>
+<div class="panel"><form id="f1" class="askrow"><input id="q1" type="text" aria-label="Your question" placeholder="What are your plans today?" maxlength="300" autocomplete="off"><button type="submit" class="main">Ask</button></form><div class="chips" data-chips></div></div></div></section>
+
+<section class="who" id="kunden"><div class="w"><h2>For mornings without stress</h2><div class="g">
+<div><img src="/img/amina.jpg" alt="Amina, example customer" width="602" height="376"><div><h3>Amina, 21, student in Hof</h3><p>Her lecture starts at 8 and it is raining. OOTD shows her a finished outfit from her own wardrobe, so that she catches the bus.</p><a class="go" href="/ai-stylist" data-set="8,1,campus">See Amina’s outfit</a></div></div>
+<div><img src="/img/siraj.jpg" alt="Siraj, example customer" width="602" height="376"><div><h3>Siraj, 30, consultant in Munich</h3><p>Two meetings, one dinner and only hand luggage. OOTD gives him a short packing list for the weather at his destination.</p><a class="go" href="/packing-list">See Siraj’s packing list</a></div></div></div>
+<p class="small">Amina and Siraj are invented example customers. The pictures were made with AI.</p></div></section>
+
+<section class="app" id="app"><div class="w"><div class="hd"><div><h2>More in the app</h2><p class="i">The app is being planned. This is what it should look like.</p></div><div class="row"><button type="button" id="gp" aria-label="Previous">←</button><button type="button" id="gn" aria-label="Next">→</button></div></div>
+<div id="gal" tabindex="0" role="group" aria-label="App"><figure><img src="/img/app-stil.webp" alt="App design: Style profile" width="460" height="939"><figcaption><h3>Style profile</h3><p>Say briefly what you like and whether you get cold easily</p></figcaption></figure><figure><img src="/img/app-warum.webp" alt="App design: Why this look?" width="460" height="939"><figcaption><h3>Why this look?</h3><p>A clear reason, and every piece can be swapped</p></figcaption></figure><figure><img src="/img/app-woche.webp" alt="App design: Weekly plan" width="460" height="939"><figcaption><h3>Weekly plan</h3><p>Outfits for lectures, meetings and dinners</p></figcaption></figure><figure><img src="/img/app-reise.webp" alt="App design: Packing list" width="460" height="939"><figcaption><h3>Packing list</h3><p>A small suitcase for the weather at your destination</p></figcaption></figure><figure><img src="/img/app-zahlen.webp" alt="App design: Style stats" width="460" height="939"><figcaption><h3>Style stats</h3><p>See which pieces you wear and which are waiting</p></figcaption></figure></div></div></section>
+
+<section id="funktionen"><div class="w feat"><div><h2>What OOTD does for you</h2><p>You can try five things today. Four more come with the app.</p><a class="btn main" href="/prices">See the prices</a></div>
+<ul><li><b>Digital wardrobe</b><span class="s on">Try it now</span><p>Choose pieces or add your own by name or photo</p></li>
+<li><b>Style profile</b><span class="s on">Try it now</span><p>Your style, and whether you get cold or warm easily</p></li>
+<li><b>AI stylist</b><span class="s on">Try it now</span><p>An outfit for the weather, the occasion and your wish</p></li>
+<li><b>Swap pieces</b><span class="s on">Try it now</span><p>Tap “Not my style” and OOTD looks for something else</p></li>
+<li><b>Packing list</b><span class="s on">Try it now</span><p>Pack the right things without taking too much</p></li>
+<li><b>Weekly plan</b><span class="s off">With the app</span><p>On Sunday, the outfits for the whole week</p></li>
+<li><b>Rain alert</b><span class="s off">With the app</span><p>A message when the weather turns, only if you want it</p></li>
+<li><b>Style stats</b><span class="s off">With the app</span><p>Which pieces you wear often and which are forgotten</p></li>
+<li><b>Sharing</b><span class="s off">With the app</span><p>Show your look on Instagram, TikTok or Pinterest</p></li></ul></div></section>
+
+<section class="know"><div class="w"><h2>Good to know</h2><div><details><summary>What does OOTD cost?</summary><p>A free version and Premium are planned. The test price for Premium is €3.99 a month or €29.99 a year, after a free 7-day trial. It is not final yet.</p></details><details><summary>What happens to my photos and my details?</summary><p>Your wardrobe and your photos stay in your browser. Only when you ask the AI do your question, your style and the names of your clothes go to the AI. Photos are not sent.</p></details><details><summary>Can I already download the OOTD app?</summary><p>Not yet. But you can already try the most important functions in the browser on this website.</p></details></div><a class="go" href="/questions">All questions and answers</a></div></section>
+
+<section class="last"><div class="w"><h2>Try it with your own clothes</h2><a class="btn big" href="/ai-stylist">Find my outfit</a></div></section>
+</div>
+
+<!-- ==================== STYLIST ==================== -->
+<div class="view" id="v-stylist" hidden>
+<div class="w"><div class="top" id="stylist"><h1>Your AI stylist</h1><p>Choose the weather, your style and your clothes. Then ask what to wear.</p></div>
+<div class="st"><div class="panel">
+<div><div class="wx2"><h2>Your day</h2><output id="deg2"></output></div>
+<form id="fc" class="askrow" style="margin-top:14px"><input type="text" id="city" aria-label="City" placeholder="City, e.g. Vienna" maxlength="60" autocomplete="off"><button type="submit" id="cityb">Find weather</button></form><p class="msg" id="citym" role="status" style="margin-top:8px"></p>
+<label for="temp2" style="margin-top:12px">Temperature</label><input id="temp2" type="range" min="-5" max="32" step="1" value="10">
+<div class="row" data-rain><button type="button" data-r="0">Dry</button><button type="button" data-r="1">Rain</button></div>
+<div class="row" data-occ style="margin-top:10px"><button type="button" data-o="campus">Campus</button><button type="button" data-o="work">Work</button><button type="button" data-o="trip">Travel</button></div></div></div>
+<div class="panel" id="chat"><h2>What will you wear?</h2>
+<div id="log" aria-live="polite"></div>
+<div><form id="f2" class="askrow"><input type="text" id="q2" aria-label="Your question" placeholder="Write your wish" maxlength="300" autocomplete="off"><button type="submit" class="main" id="go">Ask</button></form><div class="chips" data-chips></div></div>
+<p class="small" id="aim"></p></div>
+<div class="panel"><div><h2>Your style</h2><div class="row" id="vibe" style="margin-top:12px"></div><p class="lab" style="margin:16px 0 8px">How do you feel in the cold?</p><div class="row" id="cold"><button type="button" data-c="-1">I run warm</button><button type="button" data-c="0">Normal</button><button type="button" data-c="1">I am always cold</button></div></div>
+<div><h2>Your wardrobe</h2><p class="small" style="margin-top:6px">Example pieces to start with. Tap what you do not own.</p><div id="clos"></div></div>
+<form class="add" id="fa"><h3 style="margin-bottom:12px">Add your own piece</h3>
+<div id="phw" style="margin-bottom:14px"><span class="btn" id="phl"><span id="pht">Choose a photo</span><input id="ph" type="file" accept="image/*" aria-label="Photo"></span></div>
+<label for="an">Name</label><input type="text" id="an" maxlength="40" autocomplete="off" placeholder="e.g. Red wool scarf" style="margin-bottom:10px">
+<div class="r"><div><label for="ak">Type</label><select id="ak"></select></div><div><label for="ac">Colour</label><input id="ac" type="color" value="#c4532f"></div></div>
+<div class="acts"><button type="submit" class="main">Add</button><button type="button" id="reset">Reset wardrobe</button></div><p class="msg" id="am" role="status" style="margin-top:10px"></p></form>
+</div>
+</div></div>
+</div>
+
+<!-- ==================== REISE ==================== -->
+<div class="view" id="v-reise" hidden>
+<div class="w"><div class="top" id="reise"><h1>Pack less, have everything</h1><p>Tell us the length, the weather and your meetings. You get a short list to tick off. In the app this is planned for Premium.</p></div>
+<div class="pk"><div class="panel" id="fp"><div><output id="pdo"></output><label for="pd">How many days?</label><input id="pd" type="range" min="1" max="10" value="3"></div>
+<div><output id="pto"></output><label for="pt">Temperature there</label><input id="pt" type="range" min="-5" max="32" value="12"></div>
+<div><output id="pmo"></output><label for="pm">Days with meetings</label><input id="pm" type="range" min="0" max="10" value="2"></div>
+<div class="row"><button type="button" id="pr0">Dry</button><button type="button" id="pr1">Rain</button></div></div>
+<div class="panel"><div class="pkh"><h2 id="pkt">Your list</h2><output id="pkc"></output></div><ul id="pl"></ul></div></div></div>
+</div>
+
+<!-- ==================== PREISE ==================== -->
+<div class="view" id="v-preise" hidden>
+<div class="w"><div class="top" id="preise" style="padding-bottom:20px"><h1>Start for free</h1><p>Your daily outfit costs nothing. You can test Premium free for 7 days.</p></div>
+<div class="row"><button type="button" id="pmon">Monthly</button><button type="button" id="pyear">Yearly</button></div>
+<div class="pr"><div><h2>Basic</h2><p class="p">€0</p><p>For every day</p><ul><li>One outfit for every day</li><li>Up to 30 pieces in your wardrobe</li><li>Basic weather alerts</li></ul><a class="btn main" href="/ai-stylist">Try it now</a></div>
+<div><h2>Premium</h2><p class="p" id="pp"></p><p id="pn"></p><ul><li>Everything in Basic, without ads</li><li>Unlimited pieces in your wardrobe</li><li>Packing lists and outfits for the whole week</li><li>Style stats</li></ul><a class="btn" href="/packing-list">Test the packing list</a></div></div>
+<p class="after">The free version can include recommendations from partners. They are always clearly marked. All prices are test prices from our concept, and you cannot buy anything here.</p></div></div>
+
+<!-- ==================== MAGAZIN ==================== -->
+<div class="view" id="v-magazin" hidden>
+<div class="w"><div class="top" id="magazin"><h1>Magazine: well dressed in any weather</h1><p>Short answers to questions that come up every morning. From normal clothes, without a shopping list.</p></div>
+<article><div><h2><a href="/magazine/outfit-at-10-degrees">Outfit at 10 degrees: not too cold, not too warm</a></h2></div><div class="t"><p>The best outfit at 10 degrees has three layers: a thin top, a warm jumper and a jacket that you can take off easily.</p><div class="look" data-look="jack,jump,jeans,snea"></div><a class="btn" href="/magazine/outfit-at-10-degrees">Read the article</a></div></article>
+<article><div><h2><a href="/magazine/outfit-for-rain">Outfit for rain: the jacket and shoes matter</a></h2></div><div class="t"><p>In the rain you need only two special pieces: a jacket that keeps water out and shoes that stay dry inside.</p><div class="look" data-look="rain,jump,jeans,boots"></div><a class="btn" href="/magazine/outfit-for-rain">Read the article</a></div></article>
+<article><div><h2><a href="/magazine/pack-light">Three days, one backpack: how to pack light</a></h2></div><div class="t"><p>Five main pieces are enough for three days: a blazer, two tops, one pair of trousers and a jumper, plus underwear and the shoes on your feet.</p><div class="look" data-look="blaz,shirt,chino,bag"></div><a class="btn" href="/magazine/pack-light">Read the article</a></div></article>
+</div></div>
+
+<div class="view" id="v-artikel" hidden><div class="w"><p class="back" id="artikel"><a href="/magazine">Back to the magazine</a></p><article class="one"><div><h1>Outfit at 10 degrees: not too cold, not too warm</h1><div class="look" data-look="jack,jump,jeans,snea"></div></div><div class="t">
+<p>The best outfit at 10 degrees has three layers: a thin top, a warm jumper and a jacket that you can take off easily. Mornings are often cool and afternoons warmer. With layers you adapt quickly.</p>
+<h2 class="s">Three looks from normal clothes</h2>
+<ul class="fits"><li><b>Campus</b>T-shirt, jumper, jeans and trainers, with a light jacket</li><li><b>Work</b>Shirt, fine knit jumper, trousers and closed shoes</li><li><b>City trip</b>Long-sleeved top, jumper, comfortable trousers and a rain jacket</li></ul></div></article><div class="more"><h2>More from the magazine</h2><div class="acts"><a class="btn" href="/magazine/outfit-for-rain">Outfit for rain</a><a class="btn" href="/magazine/pack-light">Pack light</a><a class="btn main" href="/ai-stylist">Find today’s outfit</a></div></div></div></div>
+
+<div class="view" id="v-regen" hidden><div class="w"><p class="back" id="regen"><a href="/magazine">Back to the magazine</a></p><article class="one"><div><h1>Outfit for rain: the jacket and shoes matter</h1><div class="look" data-look="rain,jump,jeans,boots"></div></div><div class="t"><p>In the rain you need only two special pieces: a jacket that keeps water out and shoes that stay dry inside. The rest of your outfit can stay the same.</p><h2 class="s">What to leave at home</h2><p>Suede and light fabric shoes stain quickly. Long, wide trousers soak up water from the ground. Trousers that end above the shoe stay dry for longer.</p></div></article><div class="more"><h2>More from the magazine</h2><div class="acts"><a class="btn" href="/magazine/outfit-at-10-degrees">Outfit at 10 degrees</a><a class="btn" href="/magazine/pack-light">Pack light</a><a class="btn main" href="/ai-stylist">Find today’s outfit</a></div></div></div></div>
+
+<div class="view" id="v-drei-tage" hidden><div class="w"><p class="back" id="drei-tage"><a href="/magazine">Back to the magazine</a></p><article class="one"><div><h1>Three days, one backpack: how to pack light</h1><div class="look" data-look="blaz,shirt,chino,bag"></div></div><div class="t"><p>Five main pieces are enough for three days: a blazer, two tops, one pair of trousers and a jumper, plus underwear and the shoes on your feet. Choose colours that all go together. Then every top makes a new outfit.</p><h2 class="s">The easiest trick</h2><p>Wear the heaviest things on the way: jacket, jumper and the sturdy shoes. That keeps the bag small.</p><a class="btn" href="/packing-list">Make your own packing list</a></div></article><div class="more"><h2>More from the magazine</h2><div class="acts"><a class="btn" href="/magazine/outfit-at-10-degrees">Outfit at 10 degrees</a><a class="btn" href="/magazine/outfit-for-rain">Outfit for rain</a><a class="btn main" href="/ai-stylist">Find today’s outfit</a></div></div></div></div>
+
+
+<!-- ==================== PARTNER ==================== -->
+<div class="view" id="v-partner" hidden>
+<div class="w"><div class="top" id="partner"><h1>Be there when someone decides what to wear</h1><p>OOTD knows the occasion, the weather and the wardrobe. If something is really missing, a fitting offer can help.</p></div></div>
+<div class="pa"><div><h2>Fashion brands</h2><p>Show fitting pieces when there is a gap in the wardrobe.</p><ul><li>Recommendation by weather and occasion</li><li>Clearly marked as an ad</li><li>Commission only for a purchase</li></ul></div>
+<div><h2>Second-hand platforms</h2><p>Many pieces hang unworn in the wardrobe. With you, they find someone who wears them.</p><ul><li>Note on pieces not worn for a long time</li><li>A direct way to sell them</li><li>Fits the idea: use first, then buy</li></ul></div>
+<div><h2>Universities and events</h2><p>We show OOTD where the morning starts early.</p><ul><li>Campus stand with a live demo</li><li>Workshop: one piece, three outfits</li><li>Flyer with a QR code</li></ul></div></div>
+<section><div class="w rule"><h2>Our rules for advertising</h2><ol><li><b>Own clothes come first</b>An offer only appears when nothing in the wardrobe fits.</li><li><b>Ads are always recognisable</b>Every paid recommendation carries the word “Ad”.</li><li><b>No personal data for partners</b>Partners see numbers, but never a person’s wardrobe.</li></ol></div></section>
+<section class="light"><div class="w"><h2>Where we are today</h2><p style="max-width:42em;margin:14px 0 22px">The partnerships are part of our business model and have not started yet. The best way to understand the idea is to try the stylist yourself.</p><a class="btn main" href="/ai-stylist">Try the AI stylist</a></div></section></div>
+
+<!-- ==================== UEBER UNS ==================== -->
+<div class="view" id="v-ueber-uns" hidden>
+<div class="w"><div class="top" id="ueber-uns"><h1>The wardrobe is full, but the outfit is missing</h1></div><div class="ab"><div class="t"><p>Many people know this moment: it is raining, the bus is coming, and nothing seems right. The weather app says how cold it is. But it does not know your wardrobe.</p><p>OOTD connects the two. The name comes from the hashtag “Outfit of the Day”. Our idea: the app first suggests clothes you already own, not new ones from a shop.</p><p>We are Group J in the module AI-driven Marketing at Hof University. We are developing OOTD as a student project in the winter semester 2026/27. The pilot starts in Germany, and our goal is the whole of Europe.</p></div><img id="logo3" src="/img/logo.png" alt="OOTD Logo"></div></div>
+<section class="val"><div class="w g"><div><h2>Your clothes first</h2><p>We suggest what is in your wardrobe. Ads would always be clearly marked.</p></div><div><h2>You decide</h2><p>OOTD makes suggestions, not rules. Every piece can be swapped.</p></div><div><h2>Honest about AI</h2><p>We show when an answer comes from the AI. The AI can make mistakes.</p></div></div></section></div>
+
+<!-- ==================== FRAGEN ==================== -->
+<div class="view" id="v-fragen" hidden>
+<div class="w"><div class="top" id="fragen"><h1>Questions and short answers</h1></div></div>
+<section class="light qa"><div class="w g"><div><h2>Does OOTD really use my own clothes?</h2><p>Yes. You show OOTD your clothes, and OOTD combines them into outfits. You can already test this in the AI stylist on this page.</p></div>
+<div><h2>Does OOTD know the weather in my city?</h2><p>Yes. You enter your city in the AI stylist, and OOTD gets today’s forecast. You can also set the weather yourself.</p></div>
+<div><h2>What does OOTD cost?</h2><p>A free version and Premium are planned. The test price for Premium is €3.99 a month or €29.99 a year, after a free 7-day trial. It is not final yet.</p></div>
+<div><h2>What happens to my photos and my details?</h2><p>Your wardrobe and your photos stay in your browser. Only when you ask the AI do your question, your style and the names of your clothes go to the AI. Photos are not sent.</p></div>
+<div><h2>How is it different from a weather app?</h2><p>A weather app shows you 10 degrees and rain. OOTD tells you what you can wear from your own wardrobe.</p></div>
+<div><h2>Does OOTD help me pack for a trip?</h2><p>Yes. You enter the length, the weather and your meetings and get a short packing list to tick off. In the app this is planned for Premium.</p></div>
+<div><h2>Is the AI on this page real?</h2><p>Yes, the AI stylist uses a language model. When it is not available, OOTD answers with simple rules. Below every answer you see where it comes from.</p></div>
+<div><h2>Can I already download the OOTD app?</h2><p>Not yet. But you can already try the most important functions in the browser on this website.</p></div></div></section></div>
+
+<!-- ==================== RECHTLICHES ==================== -->
+<div class="view" id="v-datenschutz" hidden>
+<div class="w"><div class="top" id="datenschutz"><h1>Privacy and legal notice</h1><p>The most important point: we store nothing that you enter here.</p></div><div class="law">
+<h2>Your wardrobe</h2><p>Your style profile, your pieces and small previews of your photos stay in your browser on this device. “Reset wardrobe” deletes them.</p>
+<h2>The AI stylist</h2><p>When you ask a question, your text, the weather, your style profile and the names of your pieces go through our server to a language model at the service Groq in the USA. We do not store the questions. Please do not write personal data in the field.</p>
+<h2>Your photos</h2><p>Photos of your clothes are only made smaller and stored in your browser. They are not sent.</p>
+<h2>Weather</h2><p>When you search for a city, our server asks the service Open-Meteo for the forecast. Only the name of the city goes there. We do not ask for your location. Weather data: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
+<h2>Hosting and cookies</h2><p>The website runs on the servers of a hosting provider. It processes technical data such as your IP address so that the page can load. We set no cookies and use no statistics tools. Fonts and pictures come from our own server.</p>
+<h2>Legal notice</h2><p>OOTD is a student project of Group J in the module AI-driven Marketing, winter semester 2026/27, Hof University. The app is being planned, and nothing is sold on this page. Text, code and pictures of people were made with the help of AI.</p></div></div></div>
+</main>
+<div class="bow"></div>
+<footer><div class="w"><div><a class="logo" href="/"><img id="logo2" src="/img/logo.png" alt="" width="52" height="52">ootd</a><p>Style meets the forecast. A student project from Hof University. The app is being planned.</p></div>
+<div class="c"><b>Try it</b><a href="/ai-stylist">AI stylist</a><a href="/packing-list">Packing list</a><a href="/prices">Prices</a></div>
+<div class="c"><b>Magazine</b><a href="/magazine/outfit-at-10-degrees">Outfit at 10 degrees</a><a href="/magazine/outfit-for-rain">Outfit for rain</a><a href="/magazine/pack-light">Pack light</a></div>
+<div class="c"><b>OOTD</b><a href="/about-us">About us</a><a href="/partners">For partners</a><a href="/questions">Questions</a><a href="/privacy">Privacy and legal notice</a></div></div></footer>
+<script src="/routes.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

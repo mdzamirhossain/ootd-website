@@ -1,0 +1,14 @@
+{
+  "name": "ootd-website",
+  "version": "1.0.0",
+  "description": "Website of OOTD: outfits from your own clothes, the weather and the occasion",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node --check server.js",
+    "start": "node server.js"
+  }
+}

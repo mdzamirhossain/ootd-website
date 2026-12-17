@@ -1,0 +1,70 @@
+{
+ "en": [
+  {
+   "q": "Does OOTD really use my own clothes?",
+   "a": "Yes. You show OOTD your clothes, and OOTD combines them into outfits. You can already test this in the AI stylist on this page."
+  },
+  {
+   "q": "Does OOTD know the weather in my city?",
+   "a": "Yes. You enter your city in the AI stylist, and OOTD gets today’s forecast. You can also set the weather yourself."
+  },
+  {
+   "q": "What does OOTD cost?",
+   "a": "A free version and Premium are planned. The test price for Premium is €3.99 a month or €29.99 a year, after a free 7-day trial. It is not final yet."
+  },
+  {
+   "q": "What happens to my photos and my details?",
+   "a": "Your wardrobe and your photos stay in your browser. Only when you ask the AI do your question, your style and the names of your clothes go to the AI. Photos are not sent."
+  },
+  {
+   "q": "How is it different from a weather app?",
+   "a": "A weather app shows you 10 degrees and rain. OOTD tells you what you can wear from your own wardrobe."
+  },
+  {
+   "q": "Does OOTD help me pack for a trip?",
+   "a": "Yes. You enter the length, the weather and your meetings and get a short packing list to tick off. In the app this is planned for Premium."
+  },
+  {
+   "q": "Is the AI on this page real?",
+   "a": "Yes, the AI stylist uses a language model. When it is not available, OOTD answers with simple rules. Below every answer you see where it comes from."
+  },
+  {
+   "q": "Can I already download the OOTD app?",
+   "a": "Not yet. But you can already try the most important functions in the browser on this website."
+  }
+ ],
+ "de": [
+  {
+   "q": "Nutzt OOTD wirklich meine eigenen Kleider?",
+   "a": "Ja. Du zeigst OOTD deine Kleider, und OOTD kombiniert sie zu Outfits. Im KI-Stylisten auf dieser Seite kannst du das schon testen."
+  },
+  {
+   "q": "Kennt OOTD das Wetter in meiner Stadt?",
+   "a": "Ja. Du gibst im KI-Stylisten deine Stadt ein, und OOTD holt die Vorhersage für heute. Du kannst das Wetter auch selbst einstellen."
+  },
+  {
+   "q": "Was kostet OOTD?",
+   "a": "Geplant sind eine kostenlose Version und Premium. Der Testpreis für Premium ist 3,99 € im Monat oder 29,99 € im Jahr, nach 7 Tagen kostenloser Probe. Er ist noch nicht endgültig."
+  },
+  {
+   "q": "Was passiert mit meinen Fotos und meinen Angaben?",
+   "a": "Dein Kleiderschrank und deine Fotos bleiben in deinem Browser. Nur wenn du die KI fragst, gehen deine Frage, dein Stil und die Namen deiner Kleider an die KI. Fotos werden nicht gesendet."
+  },
+  {
+   "q": "Was ist anders als bei einer Wetter-App?",
+   "a": "Eine Wetter-App zeigt dir 10 Grad und Regen. OOTD sagt dir, was du aus deinem Schrank dazu anziehen kannst."
+  },
+  {
+   "q": "Hilft OOTD beim Packen für eine Reise?",
+   "a": "Ja. Du gibst Dauer, Wetter und Termine ein und bekommst eine kurze Packliste zum Abhaken. In der App ist das für Premium geplant."
+  },
+  {
+   "q": "Ist die KI auf dieser Seite echt?",
+   "a": "Ja, der KI-Stylist nutzt ein Sprachmodell. Wenn es nicht verfügbar ist, antwortet OOTD mit einfachen Regeln. Unter jeder Antwort steht, woher sie kommt."
+  },
+  {
+   "q": "Kann ich die OOTD-App schon herunterladen?",
+   "a": "Noch nicht. Auf dieser Website kannst du die wichtigsten Funktionen aber schon im Browser ausprobieren."
+  }
+ ]
+}
