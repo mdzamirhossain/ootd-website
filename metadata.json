@@ -1,5 +1,8 @@
 {
   "name": "OOTD",
   "description": "Outfits from your own clothes, the weather and the occasion. Style meets the forecast.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

@@ -29,6 +29,16 @@
 <div class="row" data-occ><button type="button" id="campus" data-o="campus">Campus</button><button type="button" id="work" data-o="work">Work</button><button type="button" id="trip" data-o="trip">Travel</button></div></div></div></div>
 </div></div>
 
+<section class="morn" id="morgen"><div class="w"><h2>Which morning sounds like yours?</h2><p class="i">Pick your moment. Every answer uses clothes you already own.</p>
+<div class="morn-g" id="mg" role="group" aria-label="Morning moments">
+<button type="button" aria-pressed="true" aria-controls="mfix" data-fix="Tell the AI stylist your plan. In seconds you get one outfit from your own wardrobe, with a reason." data-items="jack,jump,jeans,snea" data-cta="Find my outfit" data-href="/ai-stylist"><span class="em" aria-hidden="true">🌀</span><b>“Nothing goes together.”</b><small>7:35, the bus comes at 7:50</small></button>
+<button type="button" aria-pressed="false" aria-controls="mfix" data-fix="OOTD checks today's weather in your city first, so the rain jacket is already in your outfit." data-items="rain,jump,jeans,boots" data-cta="Check my weather" data-href="/ai-stylist"><span class="em" aria-hidden="true">🌧️</span><b>“It was sunny, now it rains.”</b><small>on the way to campus</small></button>
+<button type="button" aria-pressed="false" aria-controls="mfix" data-fix="Tap 'Not my style' and OOTD finds a new combination from pieces you forgot." data-items="blaz,tee,jeans,snea" data-cta="Try new combinations" data-href="/ai-stylist"><span class="em" aria-hidden="true">👕</span><b>“My wardrobe is full, but I wear the same 5 things.”</b><small>every week</small></button>
+<button type="button" aria-pressed="false" aria-controls="mfix" data-fix="Enter the days, the weather and your meetings. You get a short list to tick off." data-items="blaz,shirt,chino,bag" data-cta="Make my packing list" data-href="/packing-list"><span class="em" aria-hidden="true">🧳</span><b>“What do I pack for 3 days of meetings?”</b><small>Sunday evening, small suitcase</small></button>
+</div>
+<div class="panel mfix" id="mfix" aria-live="polite"><div class="mfix-t"><h3>Here is the fix</h3><p id="mtxt">Tell the AI stylist your plan. In seconds you get one outfit from your own wardrobe, with a reason.</p><a class="btn main" id="mbtn" href="/ai-stylist">Find my outfit</a></div><div class="look" id="mlook" data-look="jack,jump,jeans,snea"></div></div>
+</div></section>
+
 <section class="steps" id="so"><div class="w"><h2>Your outfit in three steps</h2><ol>
 <li class="a"><div class="shot"><img src="/img/app-schrank.webp" alt="App design: add clothes by photo" width="460" height="939"></div><h3>Show us your clothes</h3><p>A few pieces are enough to start. You do not need to buy anything new.</p></li>
 <li class="b"><div class="shot"><img src="/img/app-regen.webp" alt="App design: the weather in your city" width="460" height="939"></div><h3>We check the weather</h3><p>Temperature and rain in your city, together with your plans for the day.</p></li>

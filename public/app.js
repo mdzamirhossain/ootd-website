@@ -163,5 +163,6 @@ $('pr0').onclick=()=>{st.pk.r=0;pack()};$('pr1').onclick=()=>{st.pk.r=1;pack()};
 $('pl').onchange=e=>{const k=e.target.dataset.k,i=e.target.id;st.tick=e.target.checked?[...st.tick,k]:st.tick.filter(x=>x!=k);pack();$(i)?.focus()};
 const slide=d=>{const g=$('gal');g.scrollBy({left:d*(g.firstElementChild.offsetWidth+30),behavior:'smooth'})};$('gp').onclick=()=>slide(-1);$('gn').onclick=()=>slide(1);
 $('pmon').onclick=()=>{st.yr=0;price()};$('pyear').onclick=()=>{st.yr=1;price()};
+if($('mg'))$('mg').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#mg button').forEach(x=>x.setAttribute('aria-pressed',x==b));$('mtxt').textContent=b.dataset.fix;$('mbtn').textContent=b.dataset.cta;$('mbtn').setAttribute('href',b.dataset.href);$('mlook').innerHTML=b.dataset.items.split(',').map(piece).filter(Boolean).map(fig).join('')};
 load();start();route();
 }

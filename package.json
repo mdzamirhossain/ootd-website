@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "node server.js",
     "build": "node --check server.js",
+    "lint": "node --check server.js && node --check public/app.js && node --check public/routes.js",
     "start": "node server.js"
   }
 }

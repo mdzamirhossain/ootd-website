@@ -29,6 +29,16 @@
 <div class="row" data-occ><button type="button" id="campus" data-o="campus">Campus</button><button type="button" id="work" data-o="work">Arbeit</button><button type="button" id="trip" data-o="trip">Reise</button></div></div></div></div>
 </div></div>
 
+<section class="morn" id="morgen"><div class="w"><h2>Welcher Morgen klingt nach dir?</h2><p class="i">Wähle deinen Moment. Jede Antwort nutzt Kleider, die du schon hast.</p>
+<div class="morn-g" id="mg" role="group" aria-label="Morgen-Momente">
+<button type="button" aria-pressed="true" aria-controls="mfix" data-fix="Sag dem KI-Stylisten deinen Plan. In Sekunden bekommst du ein Outfit aus deinem Schrank, mit Begründung." data-items="jack,jump,jeans,snea" data-cta="Outfit finden" data-href="/de/ki-stylist"><span class="em" aria-hidden="true">🌀</span><b>„Nichts passt zusammen.“</b><small>7:35, der Bus kommt um 7:50</small></button>
+<button type="button" aria-pressed="false" aria-controls="mfix" data-fix="OOTD prüft zuerst das Wetter in deiner Stadt, also ist die Regenjacke schon dabei." data-items="rain,jump,jeans,boots" data-cta="Mein Wetter prüfen" data-href="/de/ki-stylist"><span class="em" aria-hidden="true">🌧️</span><b>„Es war sonnig, jetzt regnet es.“</b><small>auf dem Weg zum Campus</small></button>
+<button type="button" aria-pressed="false" aria-controls="mfix" data-fix="Tippe auf 'Nicht mein Stil', und OOTD findet eine neue Kombination aus vergessenen Teilen." data-items="blaz,tee,jeans,snea" data-cta="Neue Kombinationen" data-href="/de/ki-stylist"><span class="em" aria-hidden="true">👕</span><b>„Mein Schrank ist voll, aber ich trage immer dieselben 5 Teile.“</b><small>jede Woche</small></button>
+<button type="button" aria-pressed="false" aria-controls="mfix" data-fix="Gib Tage, Wetter und Termine ein. Du bekommst eine kurze Liste zum Abhaken." data-items="blaz,shirt,chino,bag" data-cta="Packliste erstellen" data-href="/de/packliste"><span class="em" aria-hidden="true">🧳</span><b>„Was packe ich für 3 Tage mit Terminen?“</b><small>Sonntagabend, kleiner Koffer</small></button>
+</div>
+<div class="panel mfix" id="mfix" aria-live="polite"><div class="mfix-t"><h3>Hier ist die Lösung</h3><p id="mtxt">Sag dem KI-Stylisten deinen Plan. In Sekunden bekommst du ein Outfit aus deinem Schrank, mit Begründung.</p><a class="btn main" id="mbtn" href="/de/ki-stylist">Outfit finden</a></div><div class="look" id="mlook" data-look="jack,jump,jeans,snea"></div></div>
+</div></section>
+
 <section class="steps" id="so"><div class="w"><h2>In drei Schritten zum Outfit</h2><ol>
 <li class="a"><div class="shot"><img src="/img/app-schrank.webp" alt="App-Entwurf: Kleider per Foto hinzufügen" width="460" height="939"></div><h3>Zeig uns deine Kleider</h3><p>Wenige Teile reichen für den Anfang. Du musst nichts Neues kaufen.</p></li>
 <li class="b"><div class="shot"><img src="/img/app-regen.webp" alt="App-Entwurf: Wetter in deiner Stadt" width="460" height="939"></div><h3>Wir prüfen das Wetter</h3><p>Temperatur und Regen in deiner Stadt, dazu deine Pläne für den Tag.</p></li>

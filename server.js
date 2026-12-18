@@ -4,7 +4,7 @@
 // 3. asks the language model for an outfit, so the secret key never reaches the browser
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
-import { join, extname, normalize, dirname } from 'node:path';
+import { join, extname, normalize, dirname, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
@@ -162,8 +162,11 @@ const server = createServer(async (req, res) => {
     if (route) return send(res, 200, 'text/html; charset=utf-8', render(route, lang, base));
     const type = TYPES[extname(clean)];
     if (type) {
-      const file = normalize(join(ROOT, 'public', decodeURIComponent(clean)));
-      if (file.startsWith(join(ROOT, 'public'))) {
+      let decoded;
+      try { decoded = decodeURIComponent(clean); } catch { return send(res, 400, TYPES['.txt'], 'Bad request'); }
+      const pub = join(ROOT, 'public');
+      const file = normalize(join(pub, decoded));
+      if (file.startsWith(pub + sep)) {
         const data = await readFile(file).catch(() => null);
         if (data) return send(res, 200, type, data, /\.(woff2|png|jpg|webp)$/.test(file) ? 'public, max-age=604800' : 'no-cache');
       }
