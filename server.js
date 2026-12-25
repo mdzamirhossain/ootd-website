@@ -51,13 +51,14 @@ function render(route, lang, base, missing = false) {
   const alt = ['en', 'de'].filter(l => route[l]).map(l => `<link rel="alternate" hreflang="${l}" href="${esc(base + route[l].path)}">`).join('') + (route.en ? `<link rel="alternate" hreflang="x-default" href="${esc(base + route.en.path)}">` : '');
   const links = missing ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${esc(url)}">
 ${alt}`;
+  const siteLd = route.view === 'v-start' && !missing ? `\n<script type="application/ld+json">\n{"@context":"https://schema.org","@type":"WebSite","name":"OOTD","alternateName":["OOTD – Outfit of the Day","ootd"],"url":"https://ootd-website.ai.studio/"}\n</script>` : '';
   const head = `<title>${esc(title)}</title>
 <meta name="description" content="${esc(text)}">
 ${links}
 <meta property="og:type" content="website"><meta property="og:site_name" content="OOTD"><meta property="og:locale" content="${lang === 'de' ? 'de_DE' : 'en_GB'}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(text)}"><meta property="og:url" content="${esc(url)}"><meta property="og:image" content="${esc(share)}">
 <meta name="twitter:card" content="summary_large_image">
-${ld(data)}`;
+${ld(data)}${siteLd}`;
   // only the view of this page is visible, also without JavaScript
   return page[lang].replace('<!--HEAD-->', () => head).replace('<!--OTHER-->', route[other]?.path || (other === 'en' ? '/magazine' : '/de/magazin'))
     .replace(/(<div class="view" id="(v-[\w-]+)")(?: hidden)?>/g, (m, a, id) => id === route.view ? a + '>' : a + ' hidden>');
