@@ -2,69 +2,61 @@
  "en": [
   {
    "q": "Does OOTD really use my own clothes?",
-   "a": "Yes. You show OOTD your clothes, and OOTD combines them into outfits. You can already test this in the AI stylist on this page."
+   "a": "Yes. You add your clothes by name or photo, and OOTD only combines pieces you already have. It does not suggest new things to buy. You can test this now in the AI stylist on this website."
   },
   {
    "q": "Does OOTD know the weather in my city?",
-   "a": "Yes. You enter your city in the AI stylist, and OOTD gets today’s forecast. You can also set the weather yourself."
+   "a": "Yes. You type in your city and OOTD gets today's forecast from the free service Open-Meteo. It does not ask for your location. Almost half of weather-app users in Germany (48%) already trust the app forecast when they choose clothes (Bitkom, January 2025). OOTD turns that forecast into an outfit."
   },
   {
    "q": "What does OOTD cost?",
-   "a": "A free version and Premium are planned. The test price for Premium is €3.99 a month or €29.99 a year, after a free 7-day trial. It is not final yet."
+   "a": "The daily outfit is free. Premium with packing lists and a weekly plan is planned at a test price of €3.99 a month or €29.99 a year, after a free 7-day trial. The prices are not final."
+  },
+  {
+   "q": "How long does it take to add my clothes?",
+   "a": "A few pieces are enough to start. You add a piece by name or with a photo, and you can add more later."
   },
   {
    "q": "What happens to my photos and my details?",
-   "a": "Your wardrobe and your photos stay in your browser. Only when you ask the AI do your question, your style and the names of your clothes go to the AI. Photos are not sent."
+   "a": "Your wardrobe and your photos stay in your browser. Photos are not sent anywhere. When you ask the AI stylist, only your question, your style profile, the weather and the names of your clothes go to the language model. We set no cookies and store no questions."
   },
   {
-   "q": "How is it different from a weather app?",
-   "a": "A weather app shows you 10 degrees and rain. OOTD tells you what you can wear from your own wardrobe."
+   "q": "How is OOTD different from Acloset, Whering or a weather app?",
+   "a": "A weather app tells you it is 10 degrees and raining, but it does not know your clothes. Wardrobe apps such as Acloset, Whering and Cladwell store your clothes and suggest outfits, and some of them also use the weather or make packing lists. OOTD wants to do all of this in one quick step in the morning: one outfit from your own clothes, for the weather and your plans, with a short reason. OOTD is a prototype, so this is what we are testing, not a proven advantage."
   },
   {
    "q": "Does OOTD help me pack for a trip?",
-   "a": "Yes. You enter the length, the weather and your meetings and get a short packing list to tick off. In the app this is planned for Premium."
-  },
-  {
-   "q": "Is the AI on this page real?",
-   "a": "Yes, the AI stylist uses a language model. When it is not available, OOTD answers with simple rules. Below every answer you see where it comes from."
-  },
-  {
-   "q": "Can I already download the OOTD app?",
-   "a": "Not yet. But you can already try the most important functions in the browser on this website."
+   "a": "Yes. You enter the number of days, the weather at your destination and your meetings, and OOTD makes a short packing list to tick off. You can try it on this website. In the app it is planned as part of Premium."
   }
  ],
  "de": [
   {
    "q": "Nutzt OOTD wirklich meine eigenen Kleider?",
-   "a": "Ja. Du zeigst OOTD deine Kleider, und OOTD kombiniert sie zu Outfits. Im KI-Stylisten auf dieser Seite kannst du das schon testen."
+   "a": "Ja. Du fügst deine Kleider mit Namen oder Foto hinzu, und OOTD kombiniert nur Teile, die du schon hast. Es schlägt dir nichts Neues zum Kaufen vor. Du kannst das jetzt schon im KI-Stylisten auf dieser Website testen."
   },
   {
    "q": "Kennt OOTD das Wetter in meiner Stadt?",
-   "a": "Ja. Du gibst im KI-Stylisten deine Stadt ein, und OOTD holt die Vorhersage für heute. Du kannst das Wetter auch selbst einstellen."
+   "a": "Ja. Du gibst deine Stadt ein, und OOTD holt die heutige Vorhersage vom kostenlosen Dienst Open-Meteo. Deinen Standort fragt OOTD nicht ab. Knapp die Hälfte der Wetter-App-Nutzer in Deutschland (48 %) vertraut bei der Kleiderwahl schon heute der Vorhersage (Bitkom, Januar 2025). OOTD macht daraus ein Outfit."
   },
   {
    "q": "Was kostet OOTD?",
-   "a": "Geplant sind eine kostenlose Version und Premium. Der Testpreis für Premium ist 3,99 € im Monat oder 29,99 € im Jahr, nach 7 Tagen kostenloser Probe. Er ist noch nicht endgültig."
+   "a": "Das tägliche Outfit ist kostenlos. Premium mit Packlisten und Wochenplan ist geplant, zum Testpreis von 3,99 € im Monat oder 29,99 € im Jahr, nach 7 Tagen kostenloser Probe. Die Preise sind noch nicht endgültig."
   },
   {
-   "q": "Was passiert mit meinen Fotos und meinen Angaben?",
-   "a": "Dein Kleiderschrank und deine Fotos bleiben in deinem Browser. Nur wenn du die KI fragst, gehen deine Frage, dein Stil und die Namen deiner Kleider an die KI. Fotos werden nicht gesendet."
+   "q": "Wie lange dauert es, meine Kleider hinzuzufügen?",
+   "a": "Für den Anfang reichen wenige Teile. Du fügst ein Teil mit Namen oder Foto hinzu und kannst später weitere ergänzen."
   },
   {
-   "q": "Was ist anders als bei einer Wetter-App?",
-   "a": "Eine Wetter-App zeigt dir 10 Grad und Regen. OOTD sagt dir, was du aus deinem Schrank dazu anziehen kannst."
+   "q": "Was passiert mit meinen Fotos und Daten?",
+   "a": "Dein Kleiderschrank und deine Fotos bleiben in deinem Browser. Fotos werden nicht verschickt. Wenn du den KI-Stylisten fragst, gehen nur deine Frage, dein Stilprofil, das Wetter und die Namen deiner Kleider an das Sprachmodell. Wir setzen keine Cookies und speichern keine Fragen."
   },
   {
-   "q": "Hilft OOTD beim Packen für eine Reise?",
-   "a": "Ja. Du gibst Dauer, Wetter und Termine ein und bekommst eine kurze Packliste zum Abhaken. In der App ist das für Premium geplant."
+   "q": "Was unterscheidet OOTD von Acloset, Whering oder einer Wetter-App?",
+   "a": "Eine Wetter-App sagt dir, dass es 10 Grad hat und regnet, aber sie kennt deine Kleider nicht. Kleiderschrank-Apps wie Acloset, Whering und Cladwell speichern deine Kleider und schlagen Outfits vor, manche nutzen auch das Wetter oder erstellen Packlisten. OOTD will alles in einem schnellen Schritt am Morgen verbinden: ein Outfit aus deinen eigenen Kleidern, passend zu Wetter und Plänen, mit kurzer Begründung. OOTD ist ein Prototyp. Das ist also das Ziel, das wir testen, kein bewiesener Vorteil."
   },
   {
-   "q": "Ist die KI auf dieser Seite echt?",
-   "a": "Ja, der KI-Stylist nutzt ein Sprachmodell. Wenn es nicht verfügbar ist, antwortet OOTD mit einfachen Regeln. Unter jeder Antwort steht, woher sie kommt."
-  },
-  {
-   "q": "Kann ich die OOTD-App schon herunterladen?",
-   "a": "Noch nicht. Auf dieser Website kannst du die wichtigsten Funktionen aber schon im Browser ausprobieren."
+   "q": "Hilft mir OOTD beim Packen für eine Reise?",
+   "a": "Ja. Du gibst die Anzahl der Tage, das Wetter am Reiseziel und deine Termine ein, und OOTD erstellt eine kurze Packliste zum Abhaken. Auf dieser Website kannst du das schon ausprobieren. In der App ist es für Premium geplant."
   }
  ]
 }

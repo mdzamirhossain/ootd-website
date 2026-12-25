@@ -69,13 +69,13 @@ window.OOTD_ROUTES=[
   "view": "v-artikel",
   "en": {
    "path": "/magazine/outfit-at-10-degrees",
-   "title": "What to wear at 10 degrees: 3 easy looks | OOTD",
-   "text": "What to wear at 10 degrees Celsius: three layers keep you neither too cold nor too warm. Three looks for campus, work and city trips."
+   "title": "Outfit at 10 degrees: onion look instead of freezing | OOTD",
+   "text": "Outfit at 10 degrees: three looks made from clothes you already own, with a layers table and a rain tip. So you stop freezing."
   },
   "de": {
    "path": "/de/magazin/outfit-bei-10-grad",
-   "title": "Outfit bei 10 Grad: 3 Looks zum Nachmachen | OOTD",
-   "text": "Outfit bei 10 Grad: Mit drei Schichten frierst und schwitzt du nicht. Drei Looks für Campus, Arbeit und Städtereise aus normalen Kleidern."
+   "title": "Outfit bei 10 Grad: Zwiebellook statt Frieren | OOTD",
+   "text": "Outfit bei 10 Grad: Drei Looks aus Kleidung, die du schon hast, mit Schichten-Tabelle und Regentipp. So frierst du nicht mehr."
   }
  },
  {

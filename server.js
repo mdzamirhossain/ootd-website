@@ -48,8 +48,9 @@ function render(route, lang, base, missing = false) {
   if (route.view === 'v-fragen') data = { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: lang, mainEntity: faq[lang].map(x => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) };
   if (/\/magazine?\//.test(path)) data = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title.split(' | ')[0], description: text, url, inLanguage: lang, author: org, publisher: org, image: share };
   // canonical and hreflang tell Google which address belongs to which language
+  const alt = ['en', 'de'].filter(l => route[l]).map(l => `<link rel="alternate" hreflang="${l}" href="${esc(base + route[l].path)}">`).join('') + (route.en ? `<link rel="alternate" hreflang="x-default" href="${esc(base + route.en.path)}">` : '');
   const links = missing ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${esc(url)}">
-<link rel="alternate" hreflang="en" href="${esc(base + route.en.path)}"><link rel="alternate" hreflang="de" href="${esc(base + route.de.path)}"><link rel="alternate" hreflang="x-default" href="${esc(base + route.en.path)}">`;
+${alt}`;
   const head = `<title>${esc(title)}</title>
 <meta name="description" content="${esc(text)}">
 ${links}
@@ -58,12 +59,12 @@ ${links}
 <meta name="twitter:card" content="summary_large_image">
 ${ld(data)}`;
   // only the view of this page is visible, also without JavaScript
-  return page[lang].replace('<!--HEAD-->', () => head).replace('<!--OTHER-->', route[other].path)
+  return page[lang].replace('<!--HEAD-->', () => head).replace('<!--OTHER-->', route[other]?.path || (other === 'en' ? '/magazine' : '/de/magazin'))
     .replace(/(<div class="view" id="(v-[\w-]+)")(?: hidden)?>/g, (m, a, id) => id === route.view ? a + '>' : a + ' hidden>');
 }
 const robots = base => `# Search engines and AI tools are welcome\nUser-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${base}/sitemap.xml\n`;
-const sitemap = base => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${routes.flatMap(r => ['en', 'de'].map(l => `<url><loc>${esc(base + r[l].path)}</loc><xhtml:link rel="alternate" hreflang="en" href="${esc(base + r.en.path)}"/><xhtml:link rel="alternate" hreflang="de" href="${esc(base + r.de.path)}"/></url>`)).join('\n')}\n</urlset>\n`;
-const llms = base => `# OOTD\n\n> OOTD plans outfits from the clothes people already own, the weather and the occasion. Student project of Hof University, Germany. The app is being planned. Pilot in Germany, goal: Europe.\n\n## Pages\n\n${routes.map(r => `- [${r.en.title.split(' | ')[0]}](${base + r.en.path}): ${r.en.text}`).join('\n')}\n\n## Questions and answers\n\n${faq.en.map(x => `### ${x.q}\n${x.a}`).join('\n\n')}\n\n## Deutsch\n\n${routes.map(r => `- [${r.de.title.split(' | ')[0]}](${base + r.de.path})`).join('\n')}\n`;
+const sitemap = base => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${routes.flatMap(r => { const ls = ['en', 'de'].filter(l => r[l]); return ls.map(l => `<url><loc>${esc(base + r[l].path)}</loc>${ls.map(a => `<xhtml:link rel="alternate" hreflang="${a}" href="${esc(base + r[a].path)}"/>`).join('')}</url>`); }).join('\n')}\n</urlset>\n`;
+const llms = base => `# OOTD\n\n> OOTD plans outfits from the clothes people already own, the weather and the occasion. Student project of Hof University, Germany. The app is being planned. Pilot in Germany, goal: Europe.\n\n## Pages\n\n${routes.filter(r => r.en).map(r => `- [${r.en.title.split(' | ')[0]}](${base + r.en.path}): ${r.en.text}`).join('\n')}\n\n## Questions and answers\n\n${faq.en.map(x => `### ${x.q}\n${x.a}`).join('\n\n')}\n\n## Deutsch\n\n${routes.filter(r => r.de).map(r => `- [${r.de.title.split(' | ')[0]}](${base + r.de.path})`).join('\n')}\n`;
 
 // ---------- limits: protects the free quota of the language model ----------
 const hits = new Map();
@@ -158,7 +159,7 @@ const server = createServer(async (req, res) => {
     if (u.pathname === '/robots.txt') return send(res, 200, TYPES['.txt'], robots(base));
     if (u.pathname === '/llms.txt') return send(res, 200, TYPES['.txt'], llms(base));
     if (u.pathname === '/sitemap.xml') return send(res, 200, 'application/xml; charset=utf-8', sitemap(base));
-    const clean = u.pathname.replace(/\/+$/, '') || '/', lang = /^\/de(\/|$)/.test(clean) ? 'de' : 'en', route = routes.find(r => r[lang].path === clean);
+    const clean = u.pathname.replace(/\/+$/, '') || '/', lang = /^\/de(\/|$)/.test(clean) ? 'de' : 'en', route = routes.find(r => r[lang]?.path === clean);
     if (route) return send(res, 200, 'text/html; charset=utf-8', render(route, lang, base));
     const type = TYPES[extname(clean)];
     if (type) {
