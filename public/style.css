@@ -122,6 +122,7 @@ header{padding-block:12px}.logo{color:var(--ink);font-size:28px}.logo img{width:
 @media(max-width:600px){.who .g>div{grid-template-columns:minmax(0,1fr)}.who .g img{width:180px;height:180px;margin-inline:auto}}
 .app{background:var(--lilac)}.app p.i{color:#4b4660}.feat li span.s{padding:5px 12px;border-radius:99px;align-self:start}.on{background:var(--mint);color:#17603a}.off{background:#efedf4;color:#565266}
 .know{background:var(--paper)}.know details{border-top:1px solid var(--line);max-width:820px}.know details:last-child{border-bottom:1px solid var(--line)}.know .w>div{margin:26px 0 18px}.know summary{font-weight:600;font-size:18px;padding:18px 0;cursor:pointer}.know details p{padding-bottom:20px;color:var(--soft);max-width:42em}
+.test{background:var(--bg);text-align:center}.test p{color:var(--soft);max-width:38em;margin:16px auto 26px}.test .msg{margin:16px auto 0;color:var(--deep);font-weight:600;max-width:38em}
 .last{background:var(--ink);color:#fff;text-align:center}.last h2{margin-bottom:26px}.last .btn{background:#fff;border-color:#fff;color:var(--ink)}.last .btn:hover{background:var(--lilac)}
 /* other pages */
 .top p{color:var(--soft)}#clos button{border-color:var(--line)}#clos button[aria-pressed=true]{border-color:var(--purple);background:#fff}.ai{background:var(--paper)}.ai .look figure{background:#fff}.me{background:var(--purple)}.ai .src,.small{color:var(--soft)}

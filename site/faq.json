@@ -14,7 +14,7 @@
   },
   {
    "q": "How long does it take to add my clothes?",
-   "a": "A few pieces are enough to start. You add a piece by name or with a photo, and you can add more later."
+   "a": "A few pieces are enough to start. You add a piece by name or with a photo, and you can add more later. In our own test of the prototype, adding one piece with a photo took less than a minute."
   },
   {
    "q": "What happens to my photos and my details?",
@@ -44,7 +44,7 @@
   },
   {
    "q": "Wie lange dauert es, meine Kleider hinzuzufügen?",
-   "a": "Für den Anfang reichen wenige Teile. Du fügst ein Teil mit Namen oder Foto hinzu und kannst später weitere ergänzen."
+   "a": "Für den Anfang reichen wenige Teile. Du fügst ein Teil mit Namen oder Foto hinzu und kannst später weitere ergänzen. In unserem eigenen Test des Prototyps hat es weniger als eine Minute gedauert, ein Teil mit Foto hinzuzufügen."
   },
   {
    "q": "Was passiert mit meinen Fotos und Daten?",

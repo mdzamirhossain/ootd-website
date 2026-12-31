@@ -470,5 +470,6 @@ $('pl').onchange=e=>{const k=e.target.dataset.k,i=e.target.id;st.tick=e.target.c
 const slide=d=>{const g=$('gal');g.scrollBy({left:d*(g.firstElementChild.offsetWidth+30),behavior:'smooth'})};$('gp').onclick=()=>slide(-1);$('gn').onclick=()=>slide(1);
 $('pmon').onclick=()=>{st.yr=0;price()};$('pyear').onclick=()=>{st.yr=1;price()};
 if($('mg'))$('mg').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#mg button').forEach(x=>x.setAttribute('aria-pressed',x==b));$('mtxt').textContent=b.dataset.fix;$('mbtn').textContent=b.dataset.cta;$('mbtn').setAttribute('href',b.dataset.href);$('mlook').innerHTML=b.dataset.items.split(',').map(piece).filter(Boolean).map(fig).join('')};
+if($('testb'))$('testb').onclick=()=>{const m=$('testm');m.textContent=L('Danke! OOTD ist ein Prototyp. Wir speichern keine Daten.','Thank you! OOTD is a prototype. We do not store any data.');m.hidden=false};
 load();start();route();
 }
