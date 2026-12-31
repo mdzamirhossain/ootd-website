@@ -12,7 +12,7 @@
 <body>
 <div class="bow"></div>
 <div class="top0"><div class="w"><header><a class="logo" href="/de"><img id="logo" src="/img/logo.png" alt="OOTD Logo: Kleiderbügel in einem Regenbogenkreis" width="46" height="46">ootd</a>
-<nav id="nav" aria-label="Menu"><a href="/de/ki-stylist">KI-Stylist</a><a href="/de/packliste">Packliste</a><a href="/de/preise">Preise</a><a href="/de/magazin">Magazin</a><a href="/de/ueber-uns">Über uns</a><a href="/de/fragen">Fragen</a><a href="/de/datenschutz">Datenschutz</a></nav>
+<nav id="nav" aria-label="Menu"><a href="/de/ki-stylist">KI-Stylist</a><a href="/de/packliste">Packliste</a><a href="/de/preise">Preise</a><a href="/de/magazin">Magazin</a><a href="/de/ueber-uns">Über uns</a><a href="/de/fragen">Fragen</a><a href="/de/datenschutz">Datenschutz</a><a href="/de/registrieren">Registrieren</a></nav>
 <a class="btn" id="lang" href="<!--OTHER-->" lang="en" hreflang="en">English</a><a class="btn main" href="/de/ki-stylist">Outfit finden</a><button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menü</button></header></div></div>
 <main>
 
@@ -30,7 +30,7 @@
 <div class="row" data-occ><button type="button" id="campus" data-o="campus">Campus</button><button type="button" id="work" data-o="work">Arbeit</button><button type="button" id="trip" data-o="trip">Reise</button></div></div></div></div>
 </div></div>
 
-<section class="test" id="test"><div class="w"><h2>Mach beim Test mit</h2><p>Wir planen ab März 2027 einen kostenlosen Test der OOTD-App in Hof. Diese Website ist ein Prototyp und sammelt keine Daten.</p><button type="button" class="btn main big" id="testb">Mach beim Test mit</button><p class="msg" id="testm" role="status" aria-live="polite" hidden></p></div></section>
+<section class="test" id="test"><div class="w"><h2>Mach beim Test mit</h2><p>Wir planen ab März 2027 einen kostenlosen Test der OOTD-App in Hof. Diese Website sammelt keine Daten, außer deiner E-Mail, wenn du dich für Updates anmeldest.</p><button type="button" class="btn main big" id="testb">Mach beim Test mit</button><p class="msg" id="testm" role="status" aria-live="polite" hidden></p></div></section>
 
 <section class="morn" id="morgen"><div class="w"><h2>Welcher Morgen klingt nach dir?</h2><p class="i">Wähle deinen Moment. Jede Antwort nutzt Kleider, die du schon hast.</p>
 <div class="morn-g" id="mg" role="group" aria-label="Morgen-Momente">
@@ -176,13 +176,20 @@
 
 <!-- ==================== RECHTLICHES ==================== -->
 <div class="view" id="v-datenschutz" hidden>
-<div class="w"><div class="top" id="datenschutz"><h1>Datenschutz und Impressum</h1><p>Das Wichtigste: Wir speichern nichts von dem, was du hier eingibst.</p></div><div class="law">
+<div class="w"><div class="top" id="datenschutz"><h1>Datenschutz und Impressum</h1><p>Diese Website sammelt keine Daten, außer deiner E-Mail, wenn du dich für Updates anmeldest.</p></div><div class="law">
 <h2>Dein Kleiderschrank</h2><p>Dein Stilprofil, deine Teile und kleine Vorschaubilder deiner Fotos bleiben in deinem Browser auf diesem Gerät. Mit „Schrank zurücksetzen“ löschst du sie.</p>
 <h2>Der KI-Stylist</h2><p>Wenn du eine Frage stellst, gehen dein Text, das Wetter, dein Stilprofil und die Namen deiner Teile über unseren Server an ein Sprachmodell beim Dienst Groq in den USA. Wir speichern die Fragen nicht. Schreib bitte keine persönlichen Daten in das Feld.</p>
 <h2>Deine Fotos</h2><p>Fotos deiner Kleider werden nur in deinem Browser verkleinert und gespeichert. Sie werden nicht gesendet.</p>
 <h2>Wetter</h2><p>Wenn du eine Stadt suchst, fragt unser Server die Vorhersage beim Dienst Open-Meteo ab. Dorthin geht nur der Name der Stadt. Deinen Standort fragen wir nicht ab. Wetterdaten: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
 <h2>Hosting und Cookies</h2><p>Die Seite läuft auf Servern eines Hosting-Anbieters. Er verarbeitet technische Daten wie deine IP-Adresse, damit die Seite geladen werden kann. Wir setzen keine Cookies und nutzen keine Statistik-Werkzeuge. Schriften und Bilder kommen von unserem eigenen Server.</p>
+<h2 id="signup">Anmeldung für Updates</h2><p>Wenn du dich anmeldest, speichern wir nur deine E-Mail-Adresse, mit Google Forms (ein Dienst von Google). Wir nutzen sie nur, um dir Neuigkeiten zu OOTD zu schicken, und geben sie nicht weiter. Du kannst dich jederzeit abmelden oder die Löschung verlangen, indem du auf eine unserer E-Mails antwortest oder uns kontaktierst (siehe Impressum). Wir löschen die Liste, wenn das Studienprojekt endet.</p>
 <h2>Impressum</h2><p>OOTD ist ein Studienprojekt der Gruppe J im Modul AI-driven Marketing, Wintersemester 2026/27, Hochschule Hof. Die App ist in Planung, und auf dieser Seite wird nichts verkauft. Text, Code und Personenbilder wurden mit Hilfe von KI erstellt.</p></div></div></div>
+
+<!-- ==================== REGISTRIEREN ==================== -->
+<div class="view" id="v-registrieren" hidden>
+<div class="w"><div class="top" id="registrieren"><h1>OOTD-Updates erhalten</h1><p>Hinterlasse deine E-Mail, wenn du Neuigkeiten zu OOTD möchtest, zum Beispiel wenn der App-Test startet. Wir nutzen deine E-Mail nur dafür, und du kannst dich jederzeit abmelden. Die Anmeldung ist freiwillig. Du kannst die Website auch ohne sie nutzen.</p></div>
+<div class="signup"><iframe class="signup-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSemEIV1PYYKjjZfP3IvTI4rRz-Yuvhi3ID84ei5CJklGFdZPQ/viewform?embedded=true" title="OOTD updates sign-up form" loading="lazy"></iframe>
+<p class="small signup-note"><a href="/de/datenschutz#signup">So gehen wir mit deiner E-Mail um</a></p></div></div></div>
 </main>
 <div class="bow"></div>
 <footer><div class="w"><div><a class="logo" href="/de"><img id="logo2" src="/img/logo.png" alt="" width="52" height="52">ootd</a><p>Style meets the forecast. Ein Studienprojekt der Hochschule Hof. Die App ist in Planung.</p></div>

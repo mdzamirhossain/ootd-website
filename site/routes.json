@@ -154,5 +154,18 @@
    "title": "Datenschutz und Impressum | OOTD",
    "text": "Welche Angaben OOTD verarbeitet, welche Dienste die Seite nutzt und wer für die Seite verantwortlich ist. Kurz und verständlich erklärt."
   }
+ },
+ {
+  "view": "v-registrieren",
+  "en": {
+   "path": "/sign-up",
+   "title": "Get OOTD updates | OOTD",
+   "text": "Leave your e-mail if you want news about OOTD, for example when the app test starts. Signing up is voluntary."
+  },
+  "de": {
+   "path": "/de/registrieren",
+   "title": "OOTD-Updates erhalten | OOTD",
+   "text": "Hinterlasse deine E-Mail, wenn du Neuigkeiten zu OOTD möchtest, zum Beispiel wenn der App-Test startet. Die Anmeldung ist freiwillig."
+  }
  }
 ]
